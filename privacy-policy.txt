@@ -1,0 +1,137 @@
+VIRALCLIP - PRIVACY POLICY AND ADS DISCLOSURE
+=============================================
+
+Last updated: 3 December 2026
+App: ViralClip (Android app ID: com.aacrazyenterprises.viralclip)
+Version: 1.0.0
+Developer: AACrazy Enterprises
+Contact: aacrazyenterprises@gmail.com
+
+ViralClip turns a video that is already on your phone into vertical,
+captioned short clips. This document explains exactly what the app does
+with your data and how advertising works.
+
+
+1. YOUR VIDEOS AND AUDIO NEVER LEAVE YOUR DEVICE
+------------------------------------------------
+Every step - reading the file, finding highlight moments, cutting,
+cropping, burning in captions and encoding - runs in FFmpeg on the
+phone. No video, frame, audio sample or caption transcript is uploaded,
+copied to a server, or shared with any third party. The app has no
+account system and no backend.
+
+
+2. WHAT IS STORED ON YOUR DEVICE
+--------------------------------
+- The list of projects and clips you created (name, timing, caption
+  text, style).
+- Your app preferences: theme, onboarding flag, creator name, clipping
+  defaults.
+- Exported MP4 files, in the app's documents directory, until you share
+  or delete them.
+
+Removing a project, using Settings > Clear local library, or
+uninstalling the app deletes this data. Exported files you have shared
+elsewhere are outside the app's control.
+
+
+3. SPEECH RECOGNITION MODEL
+---------------------------
+The optional auto-caption model is downloaded once from a public Hugging
+Face URL (about 75-77 MB) and stored on the phone. Only the model file
+is downloaded - never your audio. After that download, captioning works
+fully offline.
+
+
+4. ADVERTISING
+--------------
+Ads are served by Google AdMob (Google LLC, and Google Ireland Limited
+in the EEA/UK). Ads keep the app free.
+AdMob publisher ID: pub-2698531881286039 (see ads.txt and app-ads.txt).
+
+Formats and placement:
+- Banner: fixed above the bottom navigation on the Home, Library and
+  Settings tabs, and at the bottom of pushed screens. Visible after
+  onboarding.
+- Interstitial: after a successful export and after saving captions. At
+  most one per completed action, and only once the file is on disk.
+- Rewarded video: only when you choose to watch one to unlock extra
+  export time. Optional and user-initiated.
+
+No ads appear on the splash or onboarding screens, and nothing is shown
+while a video is analysing or rendering.
+
+Data the ads SDK may collect:
+- device identifiers, including the advertising ID (AAID/IDFA),
+- IP address and approximate (coarse) location derived from it,
+- ad interaction data such as impressions and clicks,
+- app and diagnostic information (app version, device model, OS, SDK
+  diagnostics).
+
+This data is collected by Google, not by ViralClip. We never receive
+your individual ad profile or identifiers - only aggregate earnings and
+performance reports. Google's handling is described at:
+https://policies.google.com/technologies/partner-sites
+
+Your choices:
+- EEA, UK and Switzerland: a Google-certified consent message is shown
+  before any ad is requested. If you decline, no personalized ads are
+  requested. Change your choice any time in Settings > Ad privacy
+  options.
+- Ad personalization: reset or delete your advertising ID, and opt out
+  of ad personalization, in your device settings (Android: Settings >
+  Google > Ads; iOS: Settings > Privacy & Security > Tracking and Apple
+  Advertising).
+- Ad content is capped at a PG rating. The app is not directed at
+  children and ads are not tagged as child-directed.
+- The web preview shows no ads.
+
+Development builds that have not been configured with live ad unit IDs
+use Google's official test ads. Test ads collect no revenue and are
+replaced by real units in published builds.
+
+
+5. PERMISSIONS
+--------------
+- Internet: used only to request ads and to download the optional
+  speech-recognition model. Your videos are never sent over the network.
+- No storage or media permission. Videos are chosen through the Android
+  system photo picker / file picker, which gives the app access to the
+  single file you picked.
+
+
+6. CHILDREN
+-----------
+ViralClip is not directed at children under 13 and does not knowingly
+collect data from them. The target audience is 13 and over, and ads are
+configured as not child-directed.
+
+
+7. ANALYTICS AND ACCOUNTS
+-------------------------
+There is no analytics SDK, no crash-reporting SDK, no account and no
+tracking beyond what the AdMob SDK does as described above.
+
+
+8. DELETING YOUR DATA
+---------------------
+Everything the app creates is stored locally. Delete a project or clip
+inside the app, use Settings > Clear local library, or uninstall the app
+- since there is no server copy, that removes the data permanently.
+Data processed by Google for advertising is governed by Google's own
+retention rules and the choices in section 4.
+
+
+9. CHANGES TO THIS POLICY
+-------------------------
+If this policy changes, the updated version is published at this same
+URL with a new "last updated" date. Continued use of the app after an
+update means you accept the revised policy.
+
+
+10. CONTACT
+-----------
+Questions about this policy, your data or the ads in the app:
+aacrazyenterprises@gmail.com
+
+Developer: AACrazy Enterprises - ViralClip
